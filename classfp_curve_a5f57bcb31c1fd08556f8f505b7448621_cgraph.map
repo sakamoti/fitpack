@@ -1,0 +1,15 @@
+<map id="fpCurve::ddx" name="fpCurve::ddx">
+<area shape="rect" id="Node000001" title="Derivative of the given order at x." alt="" coords="5,56,110,84"/>
+<area shape="rect" id="Node000002" href="$classfp_curve.html#ab06c1c1b05a2387655b1e1eb26c5b65d" title=" " alt="" coords="158,56,267,84"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,67,145,69,140,71,110,72"/>
+<area shape="rect" id="Node000004" href="$classfp_curve.html#a5ed50f73b5c9947b484a2a1dd001def8" title=" " alt="" coords="315,5,429,33"/>
+<area shape="poly" id="edge7_Node000001_Node000004" title=" " alt="" coords="109,53,157,42,302,23,298,27,158,47,111,58"/>
+<area shape="rect" id="Node000005" href="$classfp_curve.html#a3a76bed74cb9ab3389037ba209be7656" title="Zero&#45;copy fxArray view of component &#39;x&#39;." alt="" coords="328,107,416,134"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="110,82,158,93,239,105,315,116,310,116,238,110,157,98,110,87"/>
+<area shape="rect" id="Node000003" href="$classfp_fitter.html#a7b0d94b1de2ff002624656ef4fb8d8c0" title=" " alt="" coords="477,56,569,84"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="267,67,464,69,460,71,267,72"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="257,53,309,39,314,37,259,58"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="259,82,316,102,311,102,258,87"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="416,31,468,51,463,51,415,36"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="415,104,463,90,468,89,416,109"/>
+</map>

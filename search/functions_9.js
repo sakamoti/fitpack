@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['merge_5fknots_0',['merge_knots',['../namespacefitpack__surfaces.html#a0d7f13ca2d46ab67f1cc3d7b1bb664d8',1,'fitpack_surfaces']]],
-  ['mse_1',['mse',['../structfitpack__fitters_1_1fitpack__fitter.html#a76262da39321e6f256f82296c37bd973',1,'fitpack_fitters::fitpack_fitter']]]
+  ['knots_0',['knots',['../classfp_curve.html#a254ca2681f2dffd4e38e7db4c5f5ea35',1,'fpCurve::knots()'],['../classfp_curve.html#abb4d47670db1372e034bdc221bdaefca',1,'fpCurve::knots() const'],['../classfp_parametric_curve.html#a363a6890602ab3446ee825a33b043d09',1,'fpParametricCurve::knots()'],['../classfp_parametric_curve.html#a2da50a9f0d139540e251b45cd399932a',1,'fpParametricCurve::knots() const']]]
 ];

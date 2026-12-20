@@ -1,0 +1,15 @@
+<map id="fpParametricCurve.hpp" name="fpParametricCurve.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="102,5,272,33"/>
+<area shape="rect" id="Node000002" href="$fitpack_8hpp.html" title=" " alt="" coords="48,157,142,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,35,46,53,28,66,13,82,9,93,9,102,21,122,43,140,69,155,64,157,40,144,17,125,4,104,3,91,9,80,24,62,43,48,88,30"/>
+<area shape="rect" id="Node000003" href="$fp_closed_curve_8hpp.html" title=" " alt="" coords="23,81,167,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="157,45,113,83,110,79,161,41"/>
+<area shape="rect" id="Node000004" href="$fp_fitter__subtypes_8hpp.html" title=" " alt="" coords="199,157,362,184"/>
+<area shape="poly" id="edge8_Node000001_Node000004" title=" " alt="" coords="287,25,315,33,341,44,364,59,384,79,390,92,389,105,374,126,347,145,317,159,316,154,345,140,370,123,384,103,384,93,379,83,361,63,338,48,313,38,287,30"/>
+<area shape="rect" id="Node000005" href="$fp_constrained_curve_8hpp.html" title=" " alt="" coords="191,81,370,109"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="216,40,266,80,261,81,215,45"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="97,123,97,157,93,155,93,126"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="143,112,250,155,245,157,141,117"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="236,115,129,159,127,154,231,114"/>
+<area shape="poly" id="edge7_Node000005_Node000004" title=" " alt="" coords="282,123,283,158,278,155,278,126"/>
+</map>

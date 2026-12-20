@@ -1,0 +1,11 @@
+<map id="fpCurve::fit" name="fpCurve::fit">
+<area shape="rect" id="Node000001" title="Refit the current points with a new smoothing and spline order." alt="" coords="5,32,99,60"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="22,32,18,23,22,14,33,7,52,5,72,8,84,16,79,17,70,13,52,11,35,13,26,17,23,23,28,31"/>
+<area shape="rect" id="Node000002" href="$classfp_curve.html#a5ed50f73b5c9947b484a2a1dd001def8" title=" " alt="" coords="162,5,276,33"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="99,36,150,30,145,32,100,41"/>
+<area shape="rect" id="Node000004" href="$classfp_fitter.html#a2e229ae0a3ce6a16a05949e1e13202ec" title=" " alt="" coords="147,57,292,85"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="99,50,134,57,129,58,99,56"/>
+<area shape="rect" id="Node000003" href="$classfp_fitter.html#a7b0d94b1de2ff002624656ef4fb8d8c0" title=" " alt="" coords="340,32,431,60"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="277,26,327,36,322,36,277,31"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="292,57,322,55,327,55,293,63"/>
+</map>

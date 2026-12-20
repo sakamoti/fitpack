@@ -1,0 +1,11 @@
+<map id="fpPolar::fpPolar" name="fpPolar::fpPolar">
+<area shape="rect" id="Node000001" title="Copy constructor &#45; deep copy." alt="" coords="5,43,127,70"/>
+<area shape="rect" id="Node000002" href="$classfp_fitter.html#a7b0d94b1de2ff002624656ef4fb8d8c0" title=" " alt="" coords="360,5,451,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,40,174,29,264,20,347,19,342,20,264,25,175,34,121,45"/>
+<area shape="rect" id="Node000003" href="$classfp_fitter.html#a56013f0d6a642e6ae57dfa9aab682875" title="Protected constructor for derived classes (does not allocate)" alt="" coords="344,69,467,97"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="118,68,175,79,254,84,331,87,326,87,254,90,174,84,118,74"/>
+<area shape="rect" id="Node000004" href="$classfp_polar.html#a360c99d103fc42d790d57a9d47403b56" title="Default constructor &#45; allocates new fitpack_polar." alt="" coords="175,43,296,70"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="127,54,162,56,157,57,127,59"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="296,41,342,33,348,32,297,46"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="296,63,331,71,326,71,296,69"/>
+</map>

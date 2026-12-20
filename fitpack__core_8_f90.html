@@ -211,6 +211,9 @@ Functions/Subroutines</h2></td></tr>
 <tr class="memitem:ae590b9ba81851ee9d9c76e1fe127c0d1" id="r_ae590b9ba81851ee9d9c76e1fe127c0d1"><td class="memItemLeft" align="right" valign="top">pure real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>) function, dimension(n)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#ae590b9ba81851ee9d9c76e1fe127c0d1">fitpack_core::fpback</a> (a, z, n, k, nest)</td></tr>
 <tr class="memdesc:ae590b9ba81851ee9d9c76e1fe127c0d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Solve an upper triangular banded system by back-substitution.  <br /></td></tr>
 <tr class="separator:ae590b9ba81851ee9d9c76e1fe127c0d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ac0fab614ea3098f7e67c6f47fa9b4e" id="r_a5ac0fab614ea3098f7e67c6f47fa9b4e"><td class="memItemLeft" align="right" valign="top">pure logical(<a class="el" href="namespacefitpack__core.html#a650e5831ebea638e634b52942aae265c">fp_bool</a>) function&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#a5ac0fab614ea3098f7e67c6f47fa9b4e">fitpack_core::fp_rank_deficient</a> (a, n, nest)</td></tr>
+<tr class="memdesc:a5ac0fab614ea3098f7e67c6f47fa9b4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is the triangular factor of the Givens reduction rank deficient?  <br /></td></tr>
+<tr class="separator:a5ac0fab614ea3098f7e67c6f47fa9b4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae7f22eea056465653c17c25aaf23b06f" id="r_ae7f22eea056465653c17c25aaf23b06f"><td class="memItemLeft" align="right" valign="top">pure real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>) function, dimension(n)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#ae7f22eea056465653c17c25aaf23b06f">fitpack_core::fpbacp</a> (a, b, z, n, k, k1, nest)</td></tr>
 <tr class="memdesc:ae7f22eea056465653c17c25aaf23b06f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Solve a bordered upper triangular system by back-substitution.  <br /></td></tr>
 <tr class="separator:ae7f22eea056465653c17c25aaf23b06f"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -331,6 +334,9 @@ Functions/Subroutines</h2></td></tr>
 <tr class="memitem:a8357b7623d6629bc3663f8023fcd6666" id="r_a8357b7623d6629bc3663f8023fcd6666"><td class="memItemLeft" align="right" valign="top">pure subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#a8357b7623d6629bc3663f8023fcd6666">fitpack_core::fpknot</a> (x, m, t, n, fpint, nrdata, nrint, nest, istart)</td></tr>
 <tr class="memdesc:a8357b7623d6629bc3663f8023fcd6666"><td class="mdescLeft">&#160;</td><td class="mdescRight">Select and insert a new knot at the location of maximum residual.  <br /></td></tr>
 <tr class="separator:a8357b7623d6629bc3663f8023fcd6666"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aebaae2cdfea577725097d51f3aebb2b9" id="r_aebaae2cdfea577725097d51f3aebb2b9"><td class="memItemLeft" align="right" valign="top">elemental integer(<a class="el" href="namespacefitpack__core.html#a813df3760ab07292679bf3d7384ddcb7">fp_size</a>) function&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#aebaae2cdfea577725097d51f3aebb2b9">fitpack_core::fp_knots_to_add</a> (rn, fpms, reduc)</td></tr>
+<tr class="memdesc:aebaae2cdfea577725097d51f3aebb2b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Estimated number of knots to add next, clamped to the integer range.  <br /></td></tr>
+<tr class="separator:aebaae2cdfea577725097d51f3aebb2b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a07a9d1d759c2a6d39e91039f904c923b" id="r_a07a9d1d759c2a6d39e91039f904c923b"><td class="memItemLeft" align="right" valign="top">pure subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#a07a9d1d759c2a6d39e91039f904c923b">fitpack_core::fpopdi</a> (ifsu, ifsv, ifbu, ifbv, u, mu, v, mv, z, mz, z0, dz, iopt, ider, tu, nu, tv, nv, nuest, nvest, p, step, c, nc, fp, fpu, fpv, nru, nrv, wrk, lwrk)</td></tr>
 <tr class="memdesc:a07a9d1d759c2a6d39e91039f904c923b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute smoothing spline on a polar grid with origin constraints.  <br /></td></tr>
 <tr class="separator:a07a9d1d759c2a6d39e91039f904c923b"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -448,9 +454,9 @@ Functions/Subroutines</h2></td></tr>
 <tr class="memitem:aca69c8d7519a73e88f9a148c44bfd09d" id="r_aca69c8d7519a73e88f9a148c44bfd09d"><td class="memItemLeft" align="right" valign="top">pure subroutine, public&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#aca69c8d7519a73e88f9a148c44bfd09d">fitpack_core::profil</a> (ax, dims, t, n, c, k, u, cu, ier)</td></tr>
 <tr class="memdesc:aca69c8d7519a73e88f9a148c44bfd09d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cross-section of a tensor-product spline: fix one axis (any dimension).  <br /></td></tr>
 <tr class="separator:aca69c8d7519a73e88f9a148c44bfd09d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af3f1f98998618d10983c93ca4b5614d3" id="r_af3f1f98998618d10983c93ca4b5614d3"><td class="memItemLeft" align="right" valign="top">pure subroutine, public&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#af3f1f98998618d10983c93ca4b5614d3">fitpack_core::regrid</a> (iopt, dims, m, xg, z, lo, hi, k, s, nest, n, t, c, fp, wrk, lwrk, iwrk, kwrk, ier)</td></tr>
-<tr class="memdesc:af3f1f98998618d10983c93ca4b5614d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tensor-product gridded smoothing-spline fit driver for any domain dimension <code>dims</code>.  <br /></td></tr>
-<tr class="separator:af3f1f98998618d10983c93ca4b5614d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ac6b786aee72e47125d7e5c3e6ced0d" id="r_a4ac6b786aee72e47125d7e5c3e6ced0d"><td class="memItemLeft" align="right" valign="top">pure subroutine, public&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#a4ac6b786aee72e47125d7e5c3e6ced0d">fitpack_core::regrid</a> (iopt, dims, m, xg, z, lo, hi, k, s, nest, n, t, c, fp, wrk, lwrk, iwrk, kwrk, ier, maxit)</td></tr>
+<tr class="memdesc:a4ac6b786aee72e47125d7e5c3e6ced0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tensor-product gridded smoothing-spline fit driver for any domain dimension <code>dims</code>.  <br /></td></tr>
+<tr class="separator:a4ac6b786aee72e47125d7e5c3e6ced0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0c64b88d2d403641e200a68c9604f425" id="r_a0c64b88d2d403641e200a68c9604f425"><td class="memItemLeft" align="right" valign="top">pure subroutine, public&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#a0c64b88d2d403641e200a68c9604f425">fitpack_core::spalde</a> (t, n, c, k1, x, d, ier)</td></tr>
 <tr class="memdesc:a0c64b88d2d403641e200a68c9604f425"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate all derivatives of a spline at a single point.  <br /></td></tr>
 <tr class="separator:a0c64b88d2d403641e200a68c9604f425"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -600,6 +606,8 @@ Variables</h2></td></tr>
 <tr class="separator:a1d8475ed3cb1c0bfccef4ca66ef6bf59"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7d99472224f26deec2560fedeab07794" id="r_a7d99472224f26deec2560fedeab07794"><td class="memItemLeft" align="right" valign="top">integer(<a class="el" href="namespacefitpack__core.html#ab2b42bf8ab592eaa2ea37a333fd10f54">fp_flag</a>), parameter, public&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#a7d99472224f26deec2560fedeab07794">fitpack_core::knot_dim_2</a> = 2</td></tr>
 <tr class="separator:a7d99472224f26deec2560fedeab07794"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af46ee5d754ae1e88a05a71ed9151554f" id="r_af46ee5d754ae1e88a05a71ed9151554f"><td class="memItemLeft" align="right" valign="top">integer(<a class="el" href="namespacefitpack__core.html#a813df3760ab07292679bf3d7384ddcb7">fp_size</a>), parameter, public&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#af46ee5d754ae1e88a05a71ed9151554f">fitpack_core::regrid_maxit</a> = 20</td></tr>
+<tr class="separator:af46ee5d754ae1e88a05a71ed9151554f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6c5b21fc23625ebfc7f555075c13eb07" id="r_a6c5b21fc23625ebfc7f555075c13eb07"><td class="memItemLeft" align="right" valign="top">integer(<a class="el" href="namespacefitpack__core.html#a813df3760ab07292679bf3d7384ddcb7">fp_size</a>), parameter, public&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#a6c5b21fc23625ebfc7f555075c13eb07">fitpack_core::max_order</a> = 19</td></tr>
 <tr class="separator:a6c5b21fc23625ebfc7f555075c13eb07"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a668bd0af72972ca4b389eb70672f246b" id="r_a668bd0af72972ca4b389eb70672f246b"><td class="memItemLeft" align="right" valign="top">integer(<a class="el" href="namespacefitpack__core.html#a813df3760ab07292679bf3d7384ddcb7">fp_size</a>), parameter, public&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefitpack__core.html#a668bd0af72972ca4b389eb70672f246b">fitpack_core::degree_3</a> = 3</td></tr>
@@ -857,17 +865,17 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="fitpack__core_8_f90_a6e2d25f0c47b08f7fced619525b1a825_cgraph.png" border="0" usemap="#afitpack__core_8_f90_a6e2d25f0c47b08f7fced619525b1a825_cgraph" alt=""/></div>
 <map name="afitpack__core_8_f90_a6e2d25f0c47b08f7fced619525b1a825_cgraph" id="afitpack__core_8_f90_a6e2d25f0c47b08f7fced619525b1a825_cgraph">
-<area shape="rect" title=" " alt="" coords="5,103,115,128"/>
-<area shape="poly" title=" " alt="" coords="29,104,23,94,26,84,39,78,60,76,86,80,96,88,93,92,84,84,60,81,40,83,30,88,28,94,33,101"/>
-<area shape="rect" href="namespacefitpack__core.html#a44e0185b61cf87f55a1a6ffb9f10fb98" title="Test whether two reals are equal within machine precision." alt="" coords="175,29,320,55"/>
-<area shape="poly" title=" " alt="" coords="83,100,162,64,183,56,185,61,164,68,86,105"/>
-<area shape="rect" href="namespacefitpack__core.html#ab9e559a7491e780d631b07d895b4ff98" title="Test &#160;(strict greater&#45;than)." alt="" coords="169,103,326,128"/>
-<area shape="poly" title=" " alt="" coords="115,113,155,113,155,118,115,118"/>
-<area shape="rect" href="namespacefitpack__core.html#a69c35a8032dd7dfa0b593ce00610d36f" title="Test &#160;(strict less&#45;than)." alt="" coords="163,176,332,201"/>
-<area shape="poly" title=" " alt="" coords="94,126,202,168,200,173,93,131"/>
-<area shape="poly" title=" " alt="" coords="216,31,210,21,213,11,226,5,247,3,273,6,284,15,280,19,271,11,247,8,228,10,217,15,215,20,221,28"/>
-<area shape="poly" title=" " alt="" coords="216,104,210,94,213,84,226,78,247,76,273,80,284,88,280,92,271,84,247,81,228,83,217,88,215,94,221,101"/>
-<area shape="poly" title=" " alt="" coords="216,177,210,168,213,158,226,152,247,149,273,153,284,162,280,166,271,158,247,155,228,157,217,161,215,167,221,174"/>
+<area shape="rect" title=" " alt="" coords="5,105,114,133"/>
+<area shape="poly" title=" " alt="" coords="27,105,22,96,26,87,39,81,60,79,82,81,95,89,90,91,80,86,59,84,40,86,30,91,27,96,32,104"/>
+<area shape="rect" href="namespacefitpack__core.html#a44e0185b61cf87f55a1a6ffb9f10fb98" title="Test whether two reals are equal within machine precision." alt="" coords="174,29,318,57"/>
+<area shape="poly" title=" " alt="" coords="86,102,161,67,184,61,180,64,163,72,89,107"/>
+<area shape="rect" href="namespacefitpack__core.html#ab9e559a7491e780d631b07d895b4ff98" title="Test &#160;(strict greater&#45;than)." alt="" coords="168,105,324,133"/>
+<area shape="poly" title=" " alt="" coords="113,117,154,118,150,120,115,122"/>
+<area shape="rect" href="namespacefitpack__core.html#a69c35a8032dd7dfa0b593ce00610d36f" title="Test &#160;(strict less&#45;than)." alt="" coords="162,181,330,209"/>
+<area shape="poly" title=" " alt="" coords="96,131,198,173,194,177,95,136"/>
+<area shape="poly" title=" " alt="" coords="213,28,208,20,212,11,225,5,246,3,268,5,281,14,276,14,266,10,246,8,227,10,216,15,214,20,218,29"/>
+<area shape="poly" title=" " alt="" coords="213,104,208,96,212,87,225,81,246,79,268,81,281,90,276,90,266,86,246,84,227,86,216,91,214,96,218,105"/>
+<area shape="poly" title=" " alt="" coords="213,180,208,172,212,163,225,157,246,155,268,157,281,166,276,166,266,162,246,160,227,162,216,167,214,172,218,182"/>
 </map>
 </div>
 

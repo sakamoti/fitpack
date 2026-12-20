@@ -1,0 +1,14 @@
+<map id="fpConvexCurve::new_points" name="fpConvexCurve::new_points">
+<area shape="rect" id="Node000001" title="new_points" alt="" coords="5,42,162,87"/>
+<area shape="rect" id="Node000002" href="$classfp_fitter.html#a7b0d94b1de2ff002624656ef4fb8d8c0" title=" " alt="" coords="349,51,440,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,39,166,22,209,10,256,3,302,10,335,23,365,42,360,42,332,27,300,15,256,8,210,15,168,27,129,44"/>
+<area shape="rect" id="Node000003" href="$classfp_curve.html#ad466a55bc793366e85c40fd58a3bf108" title="Zero&#45;copy fxArray view of component &#39;w&#39;." alt="" coords="210,24,301,52"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="161,50,197,46,192,48,163,55"/>
+<area shape="rect" id="Node000004" href="$classfp_curve.html#a3a76bed74cb9ab3389037ba209be7656" title="Zero&#45;copy fxArray view of component &#39;x&#39;." alt="" coords="211,76,300,104"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="162,73,198,80,193,82,162,79"/>
+<area shape="rect" id="Node000005" href="$classfp_curve.html#ac12897c52d8d5a75cb00677a52d7a22c" title="Zero&#45;copy fxArray view of component &#39;y&#39;." alt="" coords="211,128,300,156"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="136,85,212,121,207,122,135,90"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="301,44,336,53,331,53,302,49"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="299,79,336,75,331,76,300,84"/>
+<area shape="poly" id="edge7_Node000005_Node000002" title=" " alt="" coords="281,125,352,87,358,86,283,130"/>
+</map>

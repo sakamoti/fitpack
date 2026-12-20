@@ -1,0 +1,8 @@
+<map id="fpSphere::least_squares" name="fpSphere::least_squares">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,183,33"/>
+<area shape="rect" id="Node000002" href="$classfp_fitter.html#a7b0d94b1de2ff002624656ef4fb8d8c0" title=" " alt="" coords="424,5,515,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,17,409,17,407,22,183,22"/>
+<area shape="rect" id="Node000003" href="$classfp_fitter.html#a2e229ae0a3ce6a16a05949e1e13202ec" title=" " alt="" coords="231,31,376,58"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,27,218,34,213,34,183,33"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="376,31,406,29,411,28,377,36"/>
+</map>

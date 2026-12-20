@@ -1,0 +1,11 @@
+<map id="fpParametricCurve::fit" name="fpParametricCurve::fit">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,34,169,62"/>
+<area shape="rect" id="Node000002" href="$classfp_fitter.html#a7b0d94b1de2ff002624656ef4fb8d8c0" title=" " alt="" coords="415,34,506,62"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,31,171,20,216,11,292,3,368,11,418,28,413,28,366,16,292,8,217,16,173,25,132,36"/>
+<area shape="rect" id="Node000003" href="$classfp_parametric_curve.html#aef66e4deea75a2a816f5323e0c2a9220" title=" " alt="" coords="217,26,367,70"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,46,204,47,199,49,169,51"/>
+<area shape="rect" id="Node000004" href="$classfp_fitter.html#a2e229ae0a3ce6a16a05949e1e13202ec" title=" " alt="" coords="219,94,364,122"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="137,60,230,88,225,91,136,65"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="367,46,402,48,397,48,368,51"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="335,91,366,80,405,69,410,67,368,85,336,96"/>
+</map>
