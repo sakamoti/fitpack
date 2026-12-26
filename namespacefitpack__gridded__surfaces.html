@@ -593,7 +593,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Extract a 1D cross-section curve from the grid surface. </p>
-<p>If <code>along_y=.true.</code>, returns \( f(y) = s(u, y) \); otherwise \( g(x) = s(x, u) \).</p>
+<p>If <code>along_y=.true.</code>, returns \( f(y) = s(u, y) \); otherwise \( g(x) = s(x, u) \). The curve has no data points: its fits and interpolations return <code>FITPACK_INPUT_ERROR</code>.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacefitpack__core.html#aca69c8d7519a73e88f9a148c44bfd09d" title="Cross-section of a tensor-product spline: fix one axis (any dimension).">profil</a> </dd></dl>
 
 </div>
@@ -830,12 +830,12 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>), dimension(:), intent(in)</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+          <td class="paramtype">real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>), dimension(size(z,1)), intent(in)</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>), dimension(size(y),size(x)), intent(in)</td>          <td class="paramname"><span class="paramname"><em>z</em></span>, </td>
+          <td class="paramtype">real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>), dimension(:,:), intent(in)</td>          <td class="paramname"><span class="paramname"><em>z</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -933,12 +933,12 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>), dimension(:), intent(in)</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+          <td class="paramtype">real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>), dimension(size(z,1)), intent(in)</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>), dimension(size(y),size(x)), intent(in)</td>          <td class="paramname"><span class="paramname"><em>z</em></span>&#160;)</td>
+          <td class="paramtype">real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>), dimension(:,:), intent(in)</td>          <td class="paramname"><span class="paramname"><em>z</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -949,6 +949,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Load new gridded data and allocate workspace. </p>
+<p>With <code>size(z,2)/=size(x)</code> the object stays empty, and the fit returns <code>FITPACK_INPUT_ERROR</code>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">this</td><td>The grid surface (destroyed and reinitialized). </td></tr>

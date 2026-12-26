@@ -163,6 +163,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a1d554a2d443d5fa50669b549eb8873a6" id="r_a1d554a2d443d5fa50669b549eb8873a6"><td class="memItemLeft" align="right" valign="top">procedure&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1d554a2d443d5fa50669b549eb8873a6">interpolate</a> (this, <a class="el" href="#a03d0f2b1596577c156de28b8a34b6339">order</a>, reset_knots)</td></tr>
 <tr class="memdesc:a1d554a2d443d5fa50669b549eb8873a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fit an interpolating spline ( \( s = 0 \)) through the data points.  <br /></td></tr>
 <tr class="separator:a1d554a2d443d5fa50669b549eb8873a6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a674f857742f051a827e883f04b194350" id="r_a674f857742f051a827e883f04b194350"><td class="memItemLeft" align="right" valign="top">procedure&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a674f857742f051a827e883f04b194350">interpolate_ends</a> (this, left, right, left_value, right_value)</td></tr>
+<tr class="memdesc:a674f857742f051a827e883f04b194350"><td class="mdescLeft">&#160;</td><td class="mdescRight">Interpolate the data points with a cubic spline that satisfies a condition at each end.  <br /></td></tr>
+<tr class="separator:a674f857742f051a827e883f04b194350"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb936690f115a945ba90d20f653cb024" id="r_adb936690f115a945ba90d20f653cb024"><td class="memItemLeft" align="right" valign="top">procedure&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb936690f115a945ba90d20f653cb024">interpolate_taut</a> (this, gamma)</td></tr>
+<tr class="memdesc:adb936690f115a945ba90d20f653cb024"><td class="mdescLeft">&#160;</td><td class="mdescRight">Interpolate the data points with a taut cubic spline.  <br /></td></tr>
+<tr class="separator:adb936690f115a945ba90d20f653cb024"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a70130ea325c5433afb81b230111a2e59" id="r_a70130ea325c5433afb81b230111a2e59"><td class="memItemLeft" align="right" valign="top">procedure&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70130ea325c5433afb81b230111a2e59">least_squares</a> (this, <a class="el" href="structfitpack__fitters_1_1fitpack__fitter.html#a2ef622360564515e14a40a24a1896163">smoothing</a>, reset_knots)</td></tr>
 <tr class="memdesc:a70130ea325c5433afb81b230111a2e59"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fit a least-squares spline with fixed knots.  <br /></td></tr>
 <tr class="separator:a70130ea325c5433afb81b230111a2e59"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -173,7 +179,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:acf6236eba73aefcb76c35e7d2a6ac089"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate the spline at a single point (pure, returns NaN on error).  <br /></td></tr>
 <tr class="separator:acf6236eba73aefcb76c35e7d2a6ac089"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aff31aa74d607af245d6a61d015f30ebd" id="r_aff31aa74d607af245d6a61d015f30ebd"><td class="memItemLeft" align="right" valign="top">generic&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff31aa74d607af245d6a61d015f30ebd">eval</a> (this, <a class="el" href="#aacb3fe59724e43456e25eafdea9eaa20">x</a>, ierr)</td></tr>
-<tr class="memdesc:aff31aa74d607af245d6a61d015f30ebd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate the spline at multiple points (with error flag).  <br /></td></tr>
+<tr class="memdesc:aff31aa74d607af245d6a61d015f30ebd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate the spline at multiple points (with error flag, returns NaN on error).  <br /></td></tr>
 <tr class="separator:aff31aa74d607af245d6a61d015f30ebd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acf6236eba73aefcb76c35e7d2a6ac089" id="r_acf6236eba73aefcb76c35e7d2a6ac089"><td class="memItemLeft" align="right" valign="top">generic&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf6236eba73aefcb76c35e7d2a6ac089">eval</a> (this, <a class="el" href="#aacb3fe59724e43456e25eafdea9eaa20">x</a>)</td></tr>
 <tr class="memdesc:acf6236eba73aefcb76c35e7d2a6ac089"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate the spline at multiple points (pure, returns NaN on error).  <br /></td></tr>
@@ -305,7 +311,7 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:ab3d9a7d4e36ebcd70b83b1552c055b34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate the spline at a single point (pure, returns NaN on error).  <br /></td></tr>
 <tr class="separator:ab3d9a7d4e36ebcd70b83b1552c055b34"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a735cb8a89868a8e9fa9286591634f852" id="r_a735cb8a89868a8e9fa9286591634f852"><td class="memItemLeft" align="right" valign="top">procedure, private&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a735cb8a89868a8e9fa9286591634f852">curve_eval_many</a> (this, <a class="el" href="#aacb3fe59724e43456e25eafdea9eaa20">x</a>, ierr)</td></tr>
-<tr class="memdesc:a735cb8a89868a8e9fa9286591634f852"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate the spline at multiple points (with error flag).  <br /></td></tr>
+<tr class="memdesc:a735cb8a89868a8e9fa9286591634f852"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate the spline at multiple points (with error flag, returns NaN on error).  <br /></td></tr>
 <tr class="separator:a735cb8a89868a8e9fa9286591634f852"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa2033866a10430114f30467d774705ef" id="r_aa2033866a10430114f30467d774705ef"><td class="memItemLeft" align="right" valign="top">procedure, private&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa2033866a10430114f30467d774705ef">curve_eval_many_pure</a> (this, <a class="el" href="#aacb3fe59724e43456e25eafdea9eaa20">x</a>)</td></tr>
 <tr class="memdesc:aa2033866a10430114f30467d774705ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate the spline at multiple points (pure, returns NaN on error).  <br /></td></tr>
@@ -589,7 +595,7 @@ Private Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>Array of derivative values \( s^{(\text{order})}(x_i) \).</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Array of derivative values \( s^{(\text{order})}(x_i) \), or NaN on error.</dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacefitpack__core.html#a76d523967d0d2a2011719c12c27b2fe7" title="Evaluate the -th derivative of a spline  at a set of points.">splder</a> </dd></dl>
 
 </div>
@@ -626,7 +632,7 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Evaluate the spline at multiple points (with error flag). </p>
+<p>Evaluate the spline at multiple points (with error flag, returns NaN on error). </p>
 
 </div>
 </div>
@@ -830,7 +836,7 @@ Private Member Functions</h2></td></tr>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">this</td><td>The fitted curve. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>Knot position to insert. </td></tr>
-    <tr><td class="paramdir">[out]</td><td class="paramname">ierr</td><td>Optional error flag.</td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">ierr</td><td>Optional error flag: <code>FITPACK_INPUT_ERROR</code> for a curve without a spline, and for a position outside its range.</td></tr>
   </table>
   </dd>
 </dl>
@@ -953,7 +959,7 @@ Here is the call graph for this function:</div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>Array of derivative values \( s^{(\text{order})}(x_i) \).</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Array of derivative values \( s^{(\text{order})}(x_i) \), or NaN on error.</dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacefitpack__core.html#a76d523967d0d2a2011719c12c27b2fe7" title="Evaluate the -th derivative of a spline  at a set of points.">splder</a> </dd></dl>
 
 </div>
@@ -1136,7 +1142,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="structfitpack__curves_1_1fitpack__curve_aff31aa74d607af245d6a61d015f30ebd_cgraph.png" border="0" usemap="#astructfitpack__curves_1_1fitpack__curve_aff31aa74d607af245d6a61d015f30ebd_cgraph" alt=""/></div>
 <map name="astructfitpack__curves_1_1fitpack__curve_aff31aa74d607af245d6a61d015f30ebd_cgraph" id="astructfitpack__curves_1_1fitpack__curve_aff31aa74d607af245d6a61d015f30ebd_cgraph">
 <area shape="rect" title="Evaluate curve at given coordinates." alt="" coords="5,58,173,103"/>
-<area shape="rect" href="namespacefitpack__curves.html#a43a979718c9a1d8b4b2a5c49663b4066" title="Evaluate the spline at multiple points (with error flag)." alt="" coords="428,10,587,55"/>
+<area shape="rect" href="namespacefitpack__curves.html#a43a979718c9a1d8b4b2a5c49663b4066" title="Evaluate the spline at multiple points (with error flag, returns NaN on error)." alt="" coords="428,10,587,55"/>
 <area shape="poly" title=" " alt="" coords="123,56,168,31,220,13,269,5,319,3,415,12,410,14,319,8,270,10,221,18,170,36,126,60"/>
 <area shape="rect" href="namespacefitpack__curves.html#a191fca4624f0221835ba534903b31e47" title="Evaluate the spline at multiple points (pure, returns NaN on error)." alt="" coords="428,105,587,149"/>
 <area shape="poly" title=" " alt="" coords="173,87,414,114,411,119,173,92"/>
@@ -1175,7 +1181,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Evaluate the spline at multiple points (with error flag). </p>
+<p>Evaluate the spline at multiple points (with error flag, returns NaN on error). </p>
 
 </div>
 </div>
@@ -1209,6 +1215,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Generate/update fitting curve, with optional smoothing. </p>
+<p>A curve without data points (e.g. a cross-section of a surface) does not change: <code>FITPACK_INPUT_ERROR</code>. </p>
 
 </div>
 </div>
@@ -1297,7 +1304,7 @@ Here is the call graph for this function:</div>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">this</td><td>The fitted curve. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>Knot position to insert. </td></tr>
-    <tr><td class="paramdir">[out]</td><td class="paramname">ierr</td><td>Optional error flag.</td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">ierr</td><td>Optional error flag: <code>FITPACK_INPUT_ERROR</code> for a curve without a spline, and for a position outside its range.</td></tr>
   </table>
   </dd>
 </dl>
@@ -1312,7 +1319,7 @@ Here is the call graph for this function:</div>
 <area shape="poly" title=" " alt="" coords="172,46,208,42,203,44,173,51"/>
 <area shape="rect" href="namespacefitpack__curves.html#ad697886ef35b0160a31ad6d1b3213797" title="Insert a single knot into the B&#45;spline representation." alt="" coords="221,75,380,119"/>
 <area shape="poly" title=" " alt="" coords="173,73,208,81,202,82,173,79"/>
-<area shape="rect" href="namespacefitpack__curves.html#a0b26792808063c7ee78d2666d04e690b" title="Grow the knot and coefficient arrays when storage is insufficient." alt="" coords="428,75,583,119"/>
+<area shape="rect" href="namespacefitpack__curves.html#abd8e1e07025d0a55dc0f756034fc7a9b" title="Grow the knots, the coefficients and the workspaces of a fit to at least min_nest knots." alt="" coords="428,75,583,119"/>
 <area shape="poly" title=" " alt="" coords="381,94,416,97,410,97,381,100"/>
 </map>
 </div>
@@ -1409,6 +1416,90 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Fit an interpolating spline ( \( s = 0 \)) through the data points. </p>
+
+</div>
+</div>
+<a id="a674f857742f051a827e883f04b194350" name="a674f857742f051a827e883f04b194350"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a674f857742f051a827e883f04b194350">&#9670;&#160;</a></span>interpolate_ends()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">procedure fitpack_curves::fitpack_curve::interpolate_ends </td>
+          <td>(</td>
+          <td class="paramtype">class(<a class="el" href="structfitpack__curves_1_1fitpack__curve.html">fitpack_curve</a>), intent(inout)</td>          <td class="paramname"><span class="paramname"><em>this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer(<a class="el" href="namespacefitpack__core.html#ab2b42bf8ab592eaa2ea37a333fd10f54">fp_flag</a>), intent(in), optional</td>          <td class="paramname"><span class="paramname"><em>left</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">integer(<a class="el" href="namespacefitpack__core.html#ab2b42bf8ab592eaa2ea37a333fd10f54">fp_flag</a>), intent(in), optional</td>          <td class="paramname"><span class="paramname"><em>right</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>), intent(in), optional</td>          <td class="paramname"><span class="paramname"><em>left_value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>), intent(in), optional</td>          <td class="paramname"><span class="paramname"><em>right_value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Interpolate the data points with a cubic spline that satisfies a condition at each end. </p>
+<p>Each end is not-a-knot (<code>END_NOT_A_KNOT</code>, as in <code>interpolate</code>), or it has a given first (<code>END_FIRST_DERIVATIVE</code>) or second (<code>END_SECOND_DERIVATIVE</code>) derivative. The weights are not used. After an error of the data or of a condition, the curve has no spline.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">this</td><td>The curve; its data points come from <code>new_points</code>. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">left</td><td>Condition at the first point. Default: <code>END_NOT_A_KNOT</code>. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">right</td><td>Condition at the last point. Default: <code>END_NOT_A_KNOT</code>. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">left_value</td><td>Derivative at the first point. Default: 0. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">right_value</td><td>Derivative at the last point. Default: 0. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Error flag: <code>FITPACK_INTERPOLATING_OK</code>, or <code>FITPACK_INPUT_ERROR</code> for fewer than 2 points, repeated abscissae, or an unknown condition. Also for a curve without data points, for a periodic curve, which has no ends, and for a convex curve, whose constraints this spline does not satisfy: these three do not change.</dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacefitpack__core.html#ac3fa9e2b509d743e412cc2473a38e694" title="Interpolating cubic spline with one condition at each end.">cubspl</a> </dd></dl>
+
+</div>
+</div>
+<a id="adb936690f115a945ba90d20f653cb024" name="adb936690f115a945ba90d20f653cb024"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb936690f115a945ba90d20f653cb024">&#9670;&#160;</a></span>interpolate_taut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">procedure fitpack_curves::fitpack_curve::interpolate_taut </td>
+          <td>(</td>
+          <td class="paramtype">class(<a class="el" href="structfitpack__curves_1_1fitpack__curve.html">fitpack_curve</a>), intent(inout)</td>          <td class="paramname"><span class="paramname"><em>this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">real(<a class="el" href="namespacefitpack__core.html#ae6ce471487dec031d833fc0e5dfdb065">fp_real</a>), intent(in), optional</td>          <td class="paramname"><span class="paramname"><em>gamma</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Interpolate the data points with a taut cubic spline. </p>
+<p>Near an abrupt change of the slope of the data, a cubic spline has inflection points that the data do not have. The taut spline puts more knots into the intervals next to such a change, and bends more sharply there. At a double knot its second derivative can jump, at a triple knot also its first derivative; <code>fourier_coefficients</code> refuses a spline with such a knot. The weights are not used. After an error of the data or of <code>gamma</code>, the curve has no spline.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">this</td><td>The curve; its data points come from <code>new_points</code>. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">gamma</td><td>Tautness. 0: the cubic spline of <code>interpolate</code>; larger than 0, up to 3: more knots where they are needed; from 3 to 6: also more knots where a point is close to an inflection point. Default: 2.5. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Error flag: <code>FITPACK_INTERPOLATING_OK</code>, or <code>FITPACK_INPUT_ERROR</code> for fewer than 4 points, repeated abscissae, or <code>gamma</code> outside 0 to 6. Also for a curve without data points, for a periodic curve, which has no ends, and for a convex curve, whose constraints this spline does not satisfy: these three do not change.</dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacefitpack__core.html#a43debb1becec1796f19fae4a5e8ee91a" title="Taut cubic spline interpolant.">tautsp</a> </dd></dl>
 
 </div>
 </div>
